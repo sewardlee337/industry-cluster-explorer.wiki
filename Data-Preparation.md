@@ -1,6 +1,8 @@
 ## Data Preparation 
 Data to be processed and visualized by **Industry Cluster Explorer** is *not* hosted on this GitHub repository. Users must supply the datasets that they intend to visualize with the dashboard. 
 
+The dashboard is designed so that non-JSON datasets provided by the user are structured in [tidy format](http://vita.had.co.nz/papers/tidy-data.pdf): data come in tables, with rows representing observations and columns representing variables.
+
 ## Required Data
 To have a working dashboard for industry cluster analysis, the user needs to supply the following datasets:
 * 2 CSV files containing panel data with industry cluster information from the time periods of interest (one dataset for the beginning of the time period, and one for the end).
@@ -8,6 +10,13 @@ To have a working dashboard for industry cluster analysis, the user needs to sup
 * A separate TopoJSON file containing geometry data for each geographic/administrative region to be mapped and analyzed.
 
 ### Industry Cluster Datasets
+There is no limit to the number of columns in your two datasets, but both should *at minimum* contain the following:
+* `cluster`
+* `region`
+* `employee_count`
+* `enterprise_count`
+* `revenue`
+* `wages`
 
 ### Cluster Types Dataset
 
@@ -26,4 +35,5 @@ For example:
 | ...                              | ...    |
 
 Please ensure that column headers `cluster` and `type` are labeled exactly as above (i.e. with no variation in capitalization and spacing, and with no extra characters). The values under the `type` column, "traded" and "local," should also not be capitalized. 
+
 ### TopoJSON Data
