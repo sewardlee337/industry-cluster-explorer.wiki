@@ -1,5 +1,5 @@
 ## Data Preparation 
-Data to be processed and visualized by **Industry Cluster Explorer** is *not* hosted on this GitHub repository. Users must supply the datasets that they intend to visualize with the dashboard. 
+Data to be processed and visualized by **Industry Cluster Explorer** are *not* hosted on this GitHub repository. Users must supply the datasets that they intend to visualize with the dashboard. 
 
 The dashboard is designed so that non-JSON datasets provided by the user are structured in [tidy format](http://vita.had.co.nz/papers/tidy-data.pdf): data come in tables, with rows representing observations and columns representing variables.
 
