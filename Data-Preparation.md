@@ -52,3 +52,6 @@ For example:
 Please ensure that column headers `cluster` and `type` are labeled exactly as above (i.e. with no variation in capitalization and spacing, and with no extra characters). The values under the `type` column, "traded" and "local," should also not be capitalized. 
 
 ### TopoJSON Data
+Each unique region listed under the `region` column of the industry cluster CSV files should have an associated TopoJSON file containing geometries for the respective region. The necessary TopoJSON files may be available through a government website as part of an Open Data initiative. 
+
+See the [TopoJSON Wiki](https://github.com/topojson/topojson/wiki) for more information regarding to this data format.
