@@ -1,4 +1,4 @@
 * Introduction
 * Data Preparation
 * Environment Setup
-* Customizing for Your Project
+* Customizing the Source Code for Your Project
