@@ -1,7 +1,7 @@
 ## Introduction
 **Industry Cluster Explorer** is a software project developed by the [Taiwan Institute for Strategy and Competitiveness](http://tisc.nccu.edu.tw/) at [National Chengchi University](http://www.nccu.edu.tw/?locale=en) (NCCU) in Taipei. It is a dashboard designed to interactively visualize industry cluster data, allowing researchers and policymakers to easily surface and consume insights relating to regional economic productivity.
 
-This project is led by and based on research conducted by Dr. Janet Tan at NCCU. It has benefited from the gracious institutional and methodological support by the Institute of Strategy and Competitiveness at Harvard Business School.  
+This project is led by and based on research conducted by Dr. Janet Tan at NCCU. It has benefited from gracious institutional and methodological support provided by the Institute for Strategy and Competitiveness at Harvard Business School.  
 
 ## Industry Cluster Research
 An industry cluster is a geographic agglomeration of related industries and their upstream suppliers, downstream purchasers, industry associations, government agencies, and educational institutions. Economic research has indicated that there is a tight relationship between presence of strong industry clusters and regional economic productivity. Industry clusters may be classified as "traded" or "local," depending on the size of the geographic market that they serve.
