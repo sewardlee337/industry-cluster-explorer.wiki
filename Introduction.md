@@ -6,4 +6,7 @@ This project is led by and based on research conducted by Dr. Janet Tan at NCCU.
 ## Industry Cluster Research
 An industry cluster is a geographic agglomeration of related industries and their upstream suppliers, downstream purchasers, industry associations, government agencies, and educational institutions. Economic research has indicated that there is a tight relationship between presence of strong industry clusters and regional economic productivity. Industry clusters may be classified as "traded" or "local," depending on the size of the geographic market that they serve.
 
-Substantial attention has been given to the theory of industry clusters since its exposition by Professor Michael Porter at Harvard Business School. Today, HBS leads the global MOC Affiliate Network -- of which NCCU is a proud member -- to study and teach high-impact microeconomic phenomena such as industry clusters. 
+Substantial attention has been given to the theory of industry clusters since its exposition by Professor Michael Porter at Harvard Business School. Today, HBS leads the global [MOC Affiliate Network](http://www.isc.hbs.edu/resources/courses/moc-affiliate-network/pages/default.aspx) -- of which NCCU is a proud member -- to study and teach high-impact microeconomic phenomena such as industry clusters.
+
+## Software Design Overview
+The Industry Cluster Explorer is written with the [R programming language](https://www.r-project.org/about.html), using the [Shiny web framework](https://shiny.rstudio.com/). These technologies were chosen after considering the relative tradeoffs between having a pleasant UI experience on the front-end and having a streamlined and widely-adopted set of tools on the back-end for maximum collaboration opportunities. 
