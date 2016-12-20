@@ -18,10 +18,10 @@ In order to have a working dashboard, your the software directory structure shou
 
 Per the [typical structure of a Shiny web application](https://shiny.rstudio.com/tutorial/lesson1/), the heart of the app consists of a pair of R files located in the root directory: `server.R` and `ui.R`.
 
-## ui.R
+### ui.R
 
 
-## server.R
+### server.R
 
 
-## calculated_metrics.R
+### calculated_metrics.R
