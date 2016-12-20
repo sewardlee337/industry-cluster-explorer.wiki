@@ -18,4 +18,4 @@ The **Industry Cluster Explorer** is written with the [R programming language](h
 The design philosophy behind **Industry Cluster Explorer** is heavily influenced by the coding style, software extensions, and [data science workflow](http://r4ds.had.co.nz/) promoted by Hadley Wickham and [RStudio](https://www.rstudio.com/).
 
 ## Collaboration
-Please consult Dr. lead developer Seward Lee (sewardlee337@gmail.com) for collaboration requests.
+Please consult lead developer Seward Lee (sewardlee337@gmail.com) for collaboration requests.
