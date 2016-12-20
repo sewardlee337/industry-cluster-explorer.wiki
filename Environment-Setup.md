@@ -1,4 +1,3 @@
-## Environment Setup
 If you have not done so in the past, download the following to your computer:
 * [R programming language](https://www.r-project.org/)
 * [RStudio IDE](https://www.rstudio.com/)
