@@ -16,3 +16,6 @@ For more information on the theory of industry clusters, see:
 The **Industry Cluster Explorer** is written with the [R programming language](https://www.r-project.org/about.html), using the [Shiny web framework](https://shiny.rstudio.com/). These technologies were chosen after considering the relative tradeoffs between having a strong UI on the front-end and having a streamlined and widely-adopted set of tools on the back-end for maximum collaboration opportunities. Thanks to its wide adoption by statisticians and data scientists, the R language ecosystem strikes a strong balance among these priorities.
 
 The design philosophy behind **Industry Cluster Explorer** is heavily influenced by the coding style, software extensions, and [data science workflow](http://r4ds.had.co.nz/) promoted by Hadley Wickham and [RStudio](https://www.rstudio.com/).
+
+## Collaboration
+Please consult Dr. Tan or lead developer Seward Lee (sewardlee337@gmail.com) for collaboration requests.
