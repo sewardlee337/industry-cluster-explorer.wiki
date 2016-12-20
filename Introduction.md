@@ -8,5 +8,12 @@ An industry cluster is a geographic agglomeration of related industries and thei
 
 Substantial attention has been given to the theory of industry clusters since its exposition by Professor Michael Porter at Harvard Business School. Today, HBS leads the global [MOC Affiliate Network](http://www.isc.hbs.edu/resources/courses/moc-affiliate-network/pages/default.aspx) -- of which NCCU is a proud member -- to study and teach high-impact microeconomic phenomena such as industry clusters.
 
+For more information on the theory of industry clusters, see:
+* [Porter, Michael E. "Clusters and the New Economics of Competition." *Harvard Business Review* 76, no. 6 (November–December 1998): 77–90.](http://www.clustermapping.us/sites/default/files/files/resource/Clusters_and_the_New_Economics_of_Competition.pdf)
+* [U.S. Cluster Mapping website](http://www.clustermapping.us/content/clusters-101)
+* [HBS Institute for Strategy and Competitveness website](http://www.isc.hbs.edu/competitiveness-economic-development/frameworks-and-key-concepts/Pages/clusters.aspx)
+
 ## Software Design Overview
-The Industry Cluster Explorer is written with the [R programming language](https://www.r-project.org/about.html), using the [Shiny web framework](https://shiny.rstudio.com/). These technologies were chosen after considering the relative tradeoffs between having a pleasant UI experience on the front-end and having a streamlined and widely-adopted set of tools on the back-end for maximum collaboration opportunities. 
+The **Industry Cluster Explorer** is written with the [R programming language](https://www.r-project.org/about.html), using the [Shiny web framework](https://shiny.rstudio.com/). These technologies were chosen after considering the relative tradeoffs between having a pleasant UI experience on the front-end and having a streamlined and widely-adopted set of tools on the back-end for maximum collaboration opportunities. Thanks to its wide adoption by statisticians and data scientists, the R language ecosystem strikes a strong balance among these priorities.
+
+The design philosophy behind **Industry Cluster Explorer** is heavily influenced by the coding style, software extensions, and data science workflow promoted by Hadley Wickham and [RStudio](https://www.rstudio.com/).
