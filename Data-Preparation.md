@@ -6,7 +6,7 @@ The dashboard is designed so that non-JSON datasets provided by the user are str
 To have a working dashboard for industry cluster analysis, the user needs to supply the following datasets:
 * 2 CSV files containing panel data from the time period of interest (one dataset for the beginning of the time period, and one for the end).
 * 1 CSV file with industry clusters labeled as "traded" or "local."
-* A separate TopoJSON file containing geometry data for each geographic/administrative region to be mapped and analyzed.
+* A separate TopoJSON file containing geospatial data for each geographic/administrative region to be mapped and analyzed.
 
 ### Industry Cluster Datasets
 The dashboard is currently designed to process and manage two sets of panel data representing industry cluster information at the beginning and end of your time period of interest. They should be in CSV format.
@@ -51,6 +51,6 @@ For example:
 Please ensure that column headers `cluster` and `type` are labeled exactly as above (i.e. with no variation in capitalization and spacing, and with no extra characters). The values under the `type` column, "traded" and "local," should also not be capitalized. 
 
 ### TopoJSON Data
-Each unique region listed under the `region` column of the industry cluster CSV files should have an associated TopoJSON file containing geometries for the respective region. The necessary TopoJSON files may be available through a government website as part of an Open Data initiative. 
+Each unique region listed under the `region` column of the industry cluster CSV files should have an associated TopoJSON file containing geospatial data for the respective region. The necessary TopoJSON files may be available through a government website as part of an Open Data initiative. 
 
 See the [TopoJSON Wiki](https://github.com/topojson/topojson/wiki) for more information regarding to this data format.
