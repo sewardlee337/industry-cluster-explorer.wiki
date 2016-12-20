@@ -10,7 +10,10 @@ To have a working dashboard for industry cluster analysis, the user needs to sup
 ### Industry Cluster Datasets
 
 ### Cluster Types Dataset
-For example:
+
+Prepare a CSV file with two columns. One should be labeled `cluster`, and contain names of the industry clusters to be analyzed. The column should be labeled `type`, and should indicate whether each industry cluster is "traded" or "local."
+
+For example: 
 
 | cluster                          | type   |
 |----------------------------------|--------|
@@ -22,4 +25,5 @@ For example:
 | Business Services                | traded |
 | ...                              | ...    |
 
+Please ensure that column headers `cluster` and `type` are labeled exactly as above (i.e. with no variation in capitalization and spacing, and with no extra characters). The values under the `type` column, "traded" and "local," should also not be capitalized. 
 ### TopoJSON Data
