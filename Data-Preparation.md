@@ -5,18 +5,33 @@ The dashboard is designed so that non-JSON datasets provided by the user are str
 
 ## Required Data
 To have a working dashboard for industry cluster analysis, the user needs to supply the following datasets:
-* 2 CSV files containing panel data with industry cluster information from the time periods of interest (one dataset for the beginning of the time period, and one for the end).
+* 2 CSV files containing panel data from the time period of interest (one dataset for the beginning of the time period, and one for the end).
 * 1 CSV file with industry clusters labeled as "traded" or "local."
 * A separate TopoJSON file containing geometry data for each geographic/administrative region to be mapped and analyzed.
 
 ### Industry Cluster Datasets
+The dashboard is currently designed to process and manage two sets of panel data representing industry cluster information at the beginning and end of your time period of interest. They should be in CSV format.
+
 There is no limit to the number of columns in your two datasets, but both should *at minimum* contain the following:
-* `cluster`
-* `region`
-* `employee_count`
-* `enterprise_count`
-* `revenue`
-* `wages`
+* `cluster` - Name of the cluster (e.g. "Aerospace Vehicles and Defense," "Agricultural Inputs and Services," etc.)
+* `region` - Geographic/administrative region for each observation.
+* `employee_count` - Number of employees.
+* `enterprise_count` - Number of enterprises.
+* `revenue` - Total revenues.
+* `wages` - Total wages paid to employees. 
+
+For example:
+
+| cluster                        | region          | employee_count | enterprise_count | revenue | wages |
+|--------------------------------|-----------------|----------------|------------------|---------|-------|
+| Aerospace Vehicles and Defense | Changhua County | 0              | 0                | 0       | 0     |
+| Aerospace Vehicles and Defense | Chiayi City     | 0              | 0                | 0       | 0     |
+| Aerospace Vehicles and Defense | Chiayi County   | 0              | 0                | 0       | 0     |
+| Aerospace Vehicles and Defense | Hsinchu City    | 0              | 0                | 0       | 0     |
+| Aerospace Vehicles and Defense | Hsinchu County  | 0              | 0                | 0       | 0     |
+| ...                            | ...             | ...            | ...              | ...     | ...   |
+
+Please ensure that column headers are labeled exactly as above (i.e. with no variation in capitalization and spacing, and with no extra characters).
 
 ### Cluster Types Dataset
 
