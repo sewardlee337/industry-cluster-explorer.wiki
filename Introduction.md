@@ -13,7 +13,7 @@ For more information on the theory of industry clusters, see:
 * [HBS Institute for Strategy and Competitveness website](http://www.isc.hbs.edu/competitiveness-economic-development/frameworks-and-key-concepts/Pages/clusters.aspx)
 
 ## Software Design Overview
-The **Industry Cluster Explorer** is written with the [R programming language](https://www.r-project.org/about.html), using the [Shiny web framework](https://shiny.rstudio.com/). These technologies were chosen after considering the relative tradeoffs between maximizing user experience by having a strong UI on the front-end, and maximizing collaboration opportunities by having a streamlined and widely-adopted set of tools on the back-end. Thanks to its wide adoption by statisticians and data scientists, the R language ecosystem strikes a strong balance between these priorities.
+**Industry Cluster Explorer** is written with the [R programming language](https://www.r-project.org/about.html), using the [Shiny web framework](https://shiny.rstudio.com/). These technologies were chosen after considering the relative tradeoffs between maximizing user experience by having a strong UI on the front-end, and maximizing collaboration opportunities by having a streamlined and widely-adopted set of tools on the back-end. Thanks to its wide adoption by statisticians and data scientists, the R language ecosystem strikes a strong balance between these priorities.
 
 The design philosophy behind **Industry Cluster Explorer** is heavily influenced by the software extensions, coding style, and [data science workflow](http://r4ds.had.co.nz/) promoted by Hadley Wickham and [RStudio](https://www.rstudio.com/).
 
