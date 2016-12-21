@@ -1,8 +1,8 @@
-If you have not done so in the past, download the following to your computer:
+If you have not done so in the past, download and install the following to your computer:
 * [R programming language](https://www.r-project.org/)
 * [RStudio IDE](https://www.rstudio.com/)
 
-Open your RStudio session and install the following packages:
+Next, open your RStudio session and install the following packages:
 * [dplyr](https://CRAN.R-project.org/package=dplyr) 
 * [googleVis](https://CRAN.R-project.org/package=googleVis)
 * [Leaflet](https://CRAN.R-project.org/package=leaflet)
