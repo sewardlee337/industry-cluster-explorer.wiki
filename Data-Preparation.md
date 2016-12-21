@@ -9,9 +9,9 @@ To have a working dashboard for industry cluster analysis, the user needs to sup
 * A separate TopoJSON file containing geospatial data for each geographic/administrative region to be mapped and analyzed.
 
 ### Industry Cluster Datasets
-The dashboard is currently designed to process and manage two sets of panel data representing industry cluster information at the beginning and end of your time period of interest. They should be in CSV format.
+The dashboard is currently designed to manage two sets of panel data representing industry cluster information from the beginning and end of your time period of interest. They should be in CSV format.
 
-There is no limit to the number of columns in your two datasets, but both should *at minimum* contain the following:
+There is no limit to the number of columns in the two datasets, but both should *at minimum* contain the following columns:
 * `cluster` - Name of the cluster (e.g. "Aerospace Vehicles and Defense," "Agricultural Inputs and Services," etc.)
 * `region` - Geographic/administrative region for each observation.
 * `employee_count` - Number of employees.
@@ -34,7 +34,7 @@ Please ensure that column headers are labeled exactly as above (i.e. with no var
 
 ### Cluster Types Dataset
 
-Prepare a CSV file with two columns. One should be labeled `cluster`, and contain names of the industry clusters to be analyzed. The column should be labeled `type`, and should indicate whether each industry cluster is "traded" or "local."
+Prepare a CSV file with two columns. One column should be labeled `cluster`, and contain names of the industry clusters to be analyzed. The other column should be labeled `type`, and should indicate whether each industry cluster is "traded" or "local."
 
 For example: 
 
@@ -48,7 +48,7 @@ For example:
 | Business Services                | traded |
 | ...                              | ...    |
 
-Please ensure that column headers `cluster` and `type` are labeled exactly as above (i.e. with no variation in capitalization and spacing, and with no extra characters). The values under the `type` column, "traded" and "local," should also not be capitalized. 
+Please ensure that column headers `cluster` and `type` are labeled exactly as above (i.e. with no variation in capitalization or spacing, and with no extra characters). The values under the `type` column, "traded" and "local," should also be uncapitalized. 
 
 ### TopoJSON Data
 Each unique region listed under the `region` column of the industry cluster CSV files should have an associated TopoJSON file containing geospatial data for the respective region. The necessary TopoJSON files may be available through a government website as part of an Open Data initiative. 
