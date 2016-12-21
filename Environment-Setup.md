@@ -8,7 +8,7 @@ Next, open your RStudio session and install the following packages:
 * [Leaflet](https://CRAN.R-project.org/package=leaflet)
 * [shinydashboard](https://CRAN.R-project.org/package=shinydashboard)
 
-To install these packages, enter the following into your R console:
+To install these packages, enter the following into your RStudio console:
 ```r
 install.packages("dplyr")
 install.packages("googleVis")
