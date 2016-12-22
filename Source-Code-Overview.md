@@ -22,9 +22,16 @@ The functions that perform calculations of metrics used in industry cluster anal
 
 ### ui.R
 
-The file `ui.R` contains instructions for rendering the layout and appearance of the dashboard's front-end user interface. For a more detailed overview of the `ui.R` file in a typical Shiny web app, see the [RStudio Shiny tutorial](http://shiny.rstudio.com/tutorial/lesson1/). 
+The file `ui.R` controls the layout and appearance of the dashboard's front-end user interface. For a more detailed overview of the `ui.R` file in a typical Shiny web app, see the [RStudio Shiny tutorial](http://shiny.rstudio.com/tutorial/lesson1/). 
 
 ### server.R
+
+The file `server.R` contains instructions that your computer needs to build the app. For **Industry Cluster Dashboard**, these include instructions to:
+* Build user widgets that depend on datasets supplied by the user (e.g. the dropdown menu that allows data to be filtered by region)
+* Build a bubble chart via the Google Charts API (via the `googleVis` R package)
+* Build an interactive map using the Leaflet JavaScript library (via the `leaflet` R package)
+
+For a more detailed overview of the `server.R` file in a typical Shiny web app, see the [RStudio Shiny tutorial](http://shiny.rstudio.com/tutorial/lesson1/). 
 
 
 ### calculated_metrics.R
