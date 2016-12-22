@@ -18,7 +18,7 @@ In order to have a working dashboard, your the software directory structure shou
 
 Per the [typical structure of a Shiny web application](https://shiny.rstudio.com/tutorial/lesson1/), the heart of the app consists of a pair of R files located in the root directory: `server.R` and `ui.R`. 
 
-The functions that perform calculations of metrics used in industry cluster analysis is stored in the file `calculated_metrics.R`, and imported into `server.R` when the web application is launched. 
+Functions that perform calculations of metrics used in industry cluster analysis is stored in the file `calculated_metrics.R`, and imported into `server.R` when the web application is launched. 
 
 ### ui.R
 
