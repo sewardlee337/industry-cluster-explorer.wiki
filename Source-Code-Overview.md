@@ -5,6 +5,11 @@ In order to have a working dashboard, your the software directory structure shou
 ├── bizcluster-dashboard
 |   ├── scripts
 |   | ├── calculated_metrics.R
+|   ├── html
+|   | ├── employ-growth-comp.html
+|   | ├── employ-growth-spec.html
+|   | ├── employ-share-spec.html
+|   | ├── rev-growth-spec.html
 |   ├── data 
 |   | ├── topojson 
 |   ├── server.R
