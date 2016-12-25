@@ -5,5 +5,4 @@
 * [Environment Setup](https://github.com/sewardlee337/bizcluster-dashboard/wiki/Environment-Setup)
 * [Data Preparation](https://github.com/sewardlee337/bizcluster-dashboard/wiki/Data-Preparation)
 * [Source Code Overview](https://github.com/sewardlee337/bizcluster-dashboard/wiki/Source-Code-Overview)
-* Customizing the Dashboard
 
