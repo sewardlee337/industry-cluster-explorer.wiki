@@ -35,3 +35,10 @@ For a more detailed overview of the `server.R` file in a typical Shiny web app, 
 
 
 ### calculated_metrics.R
+
+The file `calculated_metrics.R` contains functions that calculate metrics used in industry cluster analysis. The functions in `calculated_metrics.R` are imported into `server.R`.
+
+Functions in `calculated_metrics.R` use industry cluster datasets provided by the user to calculate:
+* Compound Annual Growth Rate (CAGR)
+* Regional Share
+* Location Quotient
