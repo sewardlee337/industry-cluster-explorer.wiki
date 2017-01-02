@@ -12,6 +12,6 @@ To install these packages, enter the following into your RStudio console:
 ```r
 install.packages("dplyr")
 install.packages("googleVis")
-install.packages("Leaflet")
+install.packages("leaflet")
 install.packages("shinydashboard")
 ```
